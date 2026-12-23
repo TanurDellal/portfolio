@@ -57,3 +57,17 @@ section {
   z-index: 1; /* Higher z-index to appear above the Spline */
   color: white; /* Change text color as needed */
 }
+
+.starfield {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.75;
+  background-image:
+    radial-gradient(1px 1px at 25px 35px, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 125px 85px, #fff 99%, transparent),
+    radial-gradient(1px 1px at 205px 155px, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 75px 225px, #fff 99%, transparent),
+    radial-gradient(1px 1px at 255px 275px, #fff 99%, transparent);
+  background-size: 300px 300px;
+}
