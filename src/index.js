@@ -1,5 +1,3 @@
-import img from "./assets/images/projects/cats.jpg";
-
 export const sections = [
   "about",
   "education",
@@ -41,7 +39,6 @@ export const projects = {
   title: "Projects",
   list: [
     {
-      image: { img },
       title: "Strengths Diary Web App",
       techStack: [
         "React.js",
@@ -62,10 +59,8 @@ export const projects = {
         "Integrated AI Strengths Assistant using HuggingFace model for pledge suggestions, supporting those less familiar with strengths",
         "Self-taught React, mastering two-way binding, state management, and modular coding principles, leading to 75.2% project grade",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Medieval-Themed Survival Game",
       techStack: ["Unity", "C#", "Git", "Visual Scripting", "Github Projects"],
       info: "Collaborative Unity Project for Game Dev Module | Sep 2023 – Jan 2024",
@@ -76,10 +71,8 @@ export const projects = {
         "Led team of 5 to develop Unity and C# game, managing task delegation, goals and meetings via GitHub, achieving 85.4% grade",
         "Scripted features like player stats, cloud-based save/load functionality and designed all menus, enriching UX and game atmosphere",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Crypto Wallet App Prototype",
       techStack: ["Java", "Kotlin", "REST API", "MySQL", "Spring Boot", "Git"],
       info: "Group Software Engineering Project for SEP Module - Jan 2023 – Apr 2023",
@@ -92,10 +85,8 @@ export const projects = {
         "Spearheaded Java back-end and database development, integrating seamlessly with Kotlin front-end via the REST API",
         "Attained 82.3% project grade and runner-up recognition for Best Cryptocurrency Application award",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Text-based Adventure Game",
       techStack: ["Java", "OOP", "GUI", "Git"],
       info: "Object-Oriented Project for OOP Module | Mar 2022 – Apr 2022",
@@ -107,10 +98,8 @@ export const projects = {
         "Strengthened structural design skills in planning and abstracting code, leading to efficiency and good time management",
         "Researched and implemented countdown feature to enhance UX (time-constrict user input), securing a flawless 100% project score",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Portfolio Website",
       techStack: ["HTML", "CSS", "JavaScript", "PHP"],
       info: "Mini project | Feb 2022 – Apr 2022",
@@ -120,10 +109,8 @@ export const projects = {
         "Created portfolio to showcase experiences using HTML, CSS, JavaScript, and PHP, developing a fundamental understanding of front-end web technologies",
         "Organised blog entries, manipulated database tables, and gained strong insight into client and server-side processing",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Text-based Game",
       techStack: ["Java"],
       info: "Procedural Programming Project | Sep 2021 – Dec 2021",
@@ -133,7 +120,6 @@ export const projects = {
         "Coded and tested a decision-making game in Java, developing logical and problem-solving skills",
         "Developed strong structural design skills in planning, writing, and abstracting code",
       ],
-      link: "#",
     },
   ],
 };
@@ -171,7 +157,6 @@ export const experiences = {
   title: "Experience",
   list: [
     {
-      image: { img },
       title: "upReach Associate",
       info: "upReach | Oct 2021 – Present",
       details: [
@@ -181,7 +166,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Mentor (Buddy Scheme)",
       info: "QMUL | Sep 2022 – Jun 2023",
       details: [
@@ -190,7 +174,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Teaching Assistant",
       info: "QMUL | Sep 2022 – Dec 2022",
       details: [
@@ -200,7 +183,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Student Consultancy",
       info: "QMUL & IBM | Jun 2022",
       details: [
@@ -210,7 +192,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Tech500 Bootcamp",
       info: "upReach | Jun 2022 – Jul 2022",
       details: [
@@ -219,7 +200,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Tech500 Hackathon",
       info: "Samsung & upReach | Mar 2022",
       details: [
@@ -229,7 +209,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "QHack Entrepreneurial Bootcamp",
       info: "QMUL | Mar 2022",
       details: [
@@ -238,7 +217,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Tata Consultancy Services Bursary Programme",
       info: "TCS & QMUL | Jan 2022 – May 2022",
       details: [
@@ -247,7 +225,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Voluntary Tutoring",
       info: "Team Up | Oct 2021 – Dec 2021",
       details: [
@@ -257,7 +234,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "QTaster & QMentoring",
       info: "QMUL | Sep 2021 – Apr 2022",
       details: [
@@ -266,9 +242,8 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "PRP Assignments",
-      techStack: ["Research", "Collaboration", "Presentation", ""],
+      techStack: ["Research", "Collaboration", "Presentation"],
       info: "Group Projects | Sep 2021 – Dec 2021",
       description:
         "Group projects focused on Ethics, Sustainability, and Problem Definition.",
@@ -277,10 +252,8 @@ export const experiences = {
         "Developed excellent time management skills while researching topics in depth under tight deadlines",
         "Led presentation of the project, achieving 34/35 and refining leadership skills",
       ],
-      link: "#",
     },
     {
-      image: { img },
       title: "Artist Profile Management",
       info: "Ediz Tan | Feb 2021 – Jun 2021",
       details: [
@@ -290,7 +263,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Accountancy Work Experience",
       info: "Billur & Co. | Jun 2019 – Jul 2019",
       details: [
@@ -299,7 +271,6 @@ export const experiences = {
       ],
     },
     {
-      image: { img },
       title: "Food Service Work Experience",
       info: "The Blue Mermaid | Jul 2017",
       details: [

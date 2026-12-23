@@ -1,0 +1,4 @@
+{
+  "plugins": ["react", "unicorn"],
+  "rules": {}
+}

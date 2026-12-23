@@ -7,8 +7,8 @@ import {
   Tech,
   Experience,
   Contact,
-  Navbar,
   Footer,
+  Navbar,
 } from "./components";
 import "./App.css";
 
@@ -24,6 +24,7 @@ export default function App() {
       <Tech />
       <Experience />
       <Contact />
+      <Footer />
     </>
   );
 }

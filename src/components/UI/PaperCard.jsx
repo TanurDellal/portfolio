@@ -9,6 +9,7 @@ const PaperCard = ({ elevation = 3, sx = {}, children }) => {
         backgroundColor: "white",
         maxWidth: "1100px",
         width: "100%",
+        ...sx,
       }}
     >
       {children}

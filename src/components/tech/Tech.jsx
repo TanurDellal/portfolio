@@ -1,9 +1,7 @@
-import { Typography, Grid2, LinearProgress, Box } from "@mui/material";
+import { Typography, LinearProgress, Box } from "@mui/material";
 import { tech } from "../..";
 import BoxCard from "../UI/BoxCard";
 import PaperCard from "../UI/PaperCard";
-import { useEffect } from "react";
-import { animate } from "framer-motion";
 
 const SkillBar = ({ skill }) => {
   // useEffect(() => {
@@ -18,7 +16,7 @@ const SkillBar = ({ skill }) => {
   const [proficiencyName, proficiencyValue] = skill.proficiency;
 
   return (
-    <PaperCard elevation={3} sx={{ marginBottom: "20px" }}>
+    <PaperCard elevation={3} sx={{ height: "100%", padding: "16px" }}>
       <Typography
         variant="h6"
         sx={{ fontWeight: "bold", marginBottom: "10px" }}
@@ -66,26 +64,31 @@ const Tech = () => {
           flex: "2",
         }}
       >
-        <Grid2
-          container
-          columns={{ xs: 2, sm: 5, md: 12 }}
-          width="100%"
-          spacing={2.5}
-          justifyContent="center"
-          alignItems="center"
+        <Box
+          sx={{
+            display: "grid",
+            gridTemplateColumns: {
+              xs: "minmax(0, 1fr)",
+              sm: "repeat(2, minmax(0, 1fr))",
+              md: "repeat(3, minmax(0, 1fr))",
+            },
+            gap: 2,
+            width: "100%",
+            maxWidth: "1100px",
+            mx: "auto",
+            justifyItems: "center",
+            alignItems: "stretch",
+          }}
         >
           {tech.skills.map((skill, index) => (
-            <Grid2
-              size={{ xs: 2, sm: 4, md: 4 }}
-              item="true"
-              width="100%"
-              maxWidth="180px"
+            <Box
               key={index}
+              sx={{ width: "100%" }}
             >
               <SkillBar skill={skill} />
-            </Grid2>
+            </Box>
           ))}
-        </Grid2>
+        </Box>
       </Box>
     </BoxCard>
   );

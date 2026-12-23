@@ -1,9 +1,9 @@
+const currentYear = new Date().getFullYear();
+
 const Footer = () => {
   return (
     <footer>
-      <p>
-        &copy; {new Date().getFullYear()} Your Company. All rights reserved.
-      </p>
+      <p>&copy; {currentYear} Tanur Dellal. All rights reserved.</p>
     </footer>
   );
 };

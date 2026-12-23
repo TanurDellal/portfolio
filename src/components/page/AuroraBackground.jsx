@@ -13,7 +13,7 @@ const AuroraBackground = () => {
       repeat: Infinity,
       repeatType: "mirror",
     });
-  }, []);
+  }, [colour]);
   return (
     <Suspense fallback={<div>Loading...</div>}>
       <motion.div

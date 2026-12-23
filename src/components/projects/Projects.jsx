@@ -14,7 +14,6 @@ import "./Projects.css";
 import BoxCard from "../UI/BoxCard";
 import { useState } from "react";
 import CloseIcon from "@mui/icons-material/Close";
-import img from "../../assets/images/projects/cats.jpg";
 
 const Projects = () => {
   const [openDetails, setOpenDetails] = useState(false);
@@ -50,20 +49,6 @@ const Projects = () => {
       >
         {projects.list.map((project, index) => (
           <PaperCard key={index}>
-            <Box sx={{ textAlign: "center", marginBottom: "20px" }}>
-              <img
-                src={img}
-                alt={project.title}
-                style={{
-                  width: "100%",
-                  maxWidth: "600px",
-                  borderRadius: "8px",
-                  boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
-                  marginBottom: "10px",
-                }}
-              />
-            </Box>
-
             <Box
               sx={{
                 marginBottom: "20px",
@@ -124,9 +109,17 @@ const Projects = () => {
                 marginTop: "20px",
               }}
             >
-              <Button variant="contained" color="primary" href={project.link}>
-                View Project
-              </Button>
+              {project.link && (
+                <Button
+                  variant="contained"
+                  color="primary"
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Project
+                </Button>
+              )}
               <Button
                 variant="contained"
                 color="primary"

@@ -1,4 +1,3 @@
-// theme.js
 import { createTheme } from "@mui/material/styles";
 
 const theme = createTheme({
@@ -23,20 +22,19 @@ const theme = createTheme({
         },
       },
     },
-  },
-
-  MuiIconButton: {
-    styleOverrides: {
-      root: {
-        color: "#fff",
+    MuiIconButton: {
+      styleOverrides: {
+        root: {
+          color: "#fff",
+        },
       },
     },
-  },
-  MuiMenuItem: {
-    styleOverrides: {
-      root: {
-        fontFamily: "Poppins, sans-serif", // Apply Poppins font to MenuItem
-        fontWeight: "700", // You can adjust the weight as needed
+    MuiMenuItem: {
+      styleOverrides: {
+        root: {
+          fontFamily: "Poppins, sans-serif",
+          fontWeight: "700",
+        },
       },
     },
   },

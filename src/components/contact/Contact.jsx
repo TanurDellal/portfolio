@@ -1,16 +1,8 @@
-import { Box, Button, Collapse, Typography } from "@mui/material";
+import { Box, Button, Typography } from "@mui/material";
 import BoxCard from "../UI/BoxCard";
-import ContactForm from "./ContactForm";
-import { useState } from "react";
 import { contact } from "../../index";
 
 const Contact = () => {
-  const [formVisible, setFormVisible] = useState(false);
-
-  const toggleFormVisibility = () => {
-    setFormVisible((prev) => !prev);
-  };
-
   return (
     <BoxCard id="contact">
       <Typography
@@ -19,25 +11,40 @@ const Contact = () => {
       >
         {contact.title}
       </Typography>
-      <Typography variant="body1" align="center" paragraph>
+      <Typography variant="body1" align="center" sx={{ mb: 2 }}>
         {contact.message}
       </Typography>
-      <Box sx={{ width: "100%", maxWidth: "600px", mx: "auto", mt: 4 }}>
+      <Box
+        sx={{
+          display: "flex",
+          flexDirection: { xs: "column", sm: "row" },
+          gap: 2,
+          width: "100%",
+          maxWidth: "600px",
+          mx: "auto",
+          mt: 4,
+        }}
+      >
         <Button
           variant="contained"
           color="primary"
-          onClick={(e) => {
-            e.preventDefault(); // Prevent default behavior
-            toggleFormVisibility();
-          }}
-          sx={{ mb: 3, width: "100%" }}
+          component="a"
+          href="mailto:tanurdellal@gmail.com"
+          sx={{ flex: 1 }}
         >
-          {formVisible ? "Hide Form" : "Send a Message"}
+          Email Tanur
         </Button>
-
-        <Collapse in={formVisible}>
-          <ContactForm />
-        </Collapse>
+        <Button
+          variant="outlined"
+          color="primary"
+          component="a"
+          href="https://github.com/TanurDellal"
+          target="_blank"
+          rel="noopener noreferrer"
+          sx={{ flex: 1 }}
+        >
+          View GitHub Profile
+        </Button>
       </Box>
     </BoxCard>
   );

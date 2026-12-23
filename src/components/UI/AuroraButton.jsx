@@ -16,6 +16,10 @@ const AuroraButton = () => {
     });
   }, [colour]);
 
+  const viewProjects = () => {
+    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <motion.button
       style={{
@@ -28,8 +32,10 @@ const AuroraButton = () => {
         borderRadius: "25px",
         marginTop: "40px",
       }}
+      onClick={viewProjects}
+      type="button"
     >
-      Hover Me
+      View My Work
     </motion.button>
   );
 };

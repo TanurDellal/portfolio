@@ -1,6 +1,6 @@
 # Portfolio Website
 
-This is my personal portfolio website (still in the works), showcasing my skills, projects, and experience throughout my journey in education till now as a Computer Science graduate! Built with a modern tech stack including HTML, CSS, Material UI, JavaScript, React.js, and emailJS, the website provides an engaging, interactive experience as opposed to a pdf CV :)
+This is the personal portfolio of Tanur Dellal, showcasing projects, technical skills, education, and professional experience.
 
 ## 💻 Tech Stack
 
@@ -9,21 +9,20 @@ This is my personal portfolio website (still in the works), showcasing my skills
 - **Material UI**: Building responsive, user-friendly, and visually appealing UI components.
 - **JavaScript**: Providing dynamic behavior to the website.
 - **React.js**: Developing a fast and interactive single-page application.
-- **emailJS**: Enabling email integration for easy contact form submissions.
+- **React 19**: Building the interactive single-page application.
+- **Vite**: Providing fast development and production builds.
 
 ## 🚀 Features
 
 - **Responsive Design**: Optimized for different screen sizes.
 - **Smooth Animations**: Enhancing the user experience with subtle transitions and animations.
-- **Contact Form**: Integrated with emailJS for seamless communication.
 - **Project Showcase**: Displays my key projects and experiences.
-- **Social Links**: Easy navigation to my LinkedIn, GitHub, and other social profiles.
+- **GitHub Link**: Provides a direct route to the source profile.
 
 ## 📂 Structure
 
 - `/src`: Contains all the React components and styles.
-- `/public`: Holds static files, including images and favicon.
-- `/styles`: Global CSS and MUI theme customizations.
+- Global styles and MUI theme customizations are stored in `/src`.
 
 ## 🛠️ Setup
 
@@ -37,13 +36,13 @@ This is my personal portfolio website (still in the works), showcasing my skills
 
 3. Install dependencies:
    ```bash
-   npm install
+   pnpm install
 
 4. Start the development server:
    ```bash
-   npm start
+   pnpm dev
 
-5. Visit the local instance at http://localhost:3000.
+5. Visit the local instance at http://localhost:5173.
 
 
 ## 🌐 Live Demo

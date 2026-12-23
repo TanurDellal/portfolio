@@ -18,6 +18,7 @@ const BoxCard = ({ id, children }) => {
         maxWidth: "100vw",
         margin: "0 auto",
         scrollSnapAlign: "start",
+        scrollMarginTop: "80px",
       }}
     >
       {children}

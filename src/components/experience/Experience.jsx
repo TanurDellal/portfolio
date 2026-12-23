@@ -2,7 +2,6 @@ import BoxCard from "../UI/BoxCard";
 import { experiences } from "../..";
 import { Box, Typography } from "@mui/material";
 import PaperCard from "../UI/PaperCard";
-import img from "../../assets/images/projects/cats.jpg";
 const Experience = () => {
   return (
     <BoxCard id="experience">
@@ -24,20 +23,6 @@ const Experience = () => {
       >
         {experiences.list.map((exp, index) => (
           <PaperCard key={index}>
-            <Box sx={{ textAlign: "center", marginBottom: "20px" }}>
-              <img
-                src={img}
-                alt={exp.title}
-                style={{
-                  width: "100%",
-                  maxWidth: "600px",
-                  borderRadius: "8px",
-                  boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
-                  marginBottom: "10px",
-                }}
-              />
-            </Box>
-
             <Typography
               variant="h5"
               sx={{ fontWeight: "bold", marginBottom: "10px" }}

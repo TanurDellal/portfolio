@@ -1,4 +1,4 @@
-import { Box, Button, Typography, useMediaQuery } from "@mui/material";
+import { Box, Typography, useMediaQuery } from "@mui/material";
 import styles from "./Hero.module.css";
 import AuroraButton from "../UI/AuroraButton";
 
